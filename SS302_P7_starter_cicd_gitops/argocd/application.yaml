@@ -9,7 +9,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/harryhaa/REPO.git
+    repoURL: https://github.com/harryhaa/SS302_P7_Kelompok3.git
     targetRevision: main
     path: k8s
   destination:
